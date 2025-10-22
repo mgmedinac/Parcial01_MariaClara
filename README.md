@@ -1,7 +1,7 @@
 # Parcial01_MariaClara
 
 **Nombre:** María Clara  
-**Materia:** Tópicos Especiales en Telemática  
+**Materia:** Tópicos Especiales en ingenieria de Software
 ---
 Respuesta a la pregunta de análisis : 
 
